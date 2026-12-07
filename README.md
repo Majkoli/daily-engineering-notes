@@ -8,6 +8,7 @@ A curated daily log of backend engineering deep-dives, **Java 21**, **Spring Boo
 
 | Date | Topic | Category |
 | :--- | :--- | :--- |
+| **2026-12-07** | [Token Bucket vs. Sliding Window Rate Limiting at the API Edge](notes/2026-12-07-rate-limiting-token-bucket.md) | Security & APIs |
 | **2026-12-06** | [Fast Integration Testing with Singleton Testcontainers in Spring Boot](notes/2026-12-06-testcontainers-reusable-singletons.md) | Testing & Quality |
 | **2026-12-05** | [Preventing Lock-Ordering Deadlocks in Multi-Row PostgreSQL Updates](notes/2026-12-05-optimistic-vs-pessimistic-deadlocks.md) | Database & Concurrency |
 | **2026-12-04** | [Standardized API Error Responses with RFC 9457 Problem Details in Spring Boot 3](notes/2026-12-04-problem-details-rfc-9457.md) | API Design |
