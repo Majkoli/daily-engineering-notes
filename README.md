@@ -8,6 +8,7 @@ A curated daily log of backend engineering deep-dives, **Java 21**, **Spring Boo
 
 | Date | Topic | Category |
 | :--- | :--- | :--- |
+| **2026-12-11** | [Migrating from RestTemplate to Spring 6 Synchronous RestClient](notes/2026-12-11-restclient-spring-boot-32.md) | Spring Boot Internals |
 | **2026-12-10** | [Generational ZGC in Java 21 for Sub-Millisecond Pause Times](notes/2026-12-10-jvm-zgc-generational-low-latency.md) | Java 21 & Performance |
 | **2026-12-09** | [Idempotent Kafka Consumers: Handling Duplicate Delivery After Rebalances](notes/2026-12-09-kafka-consumer-idempotency.md) | Distributed Systems |
 | **2026-12-08** | [Immutable Double-Entry Ledger Design for Financial Systems](notes/2026-12-08-double-entry-ledger-immutability.md) | Fintech & Architecture |
