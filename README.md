@@ -8,6 +8,7 @@ A curated daily log of backend engineering deep-dives, **Java 21**, **Spring Boo
 
 | Date | Topic | Category |
 | :--- | :--- | :--- |
+| **2026-12-15** | [Exponential Backoff with Full Jitter for Upstream API Resilience](notes/2026-12-15-exponential-backoff-full-jitter.md) | Resilience & Fault Tolerance |
 | **2026-12-14** | [The Transactional Outbox Pattern for Reliable Event Publishing](notes/2026-12-14-transactional-outbox-pattern.md) | Distributed Systems |
 | **2026-12-13** | [Java 21 Virtual Threads: Avoiding Carrier Thread Pinning with ReentrantLock](notes/2026-12-13-java-21-virtual-threads-pinning.md) | Java 21 & Concurrency |
 | **2026-12-12** | [Injecting java.time.Clock for 100% Deterministic Time-Based Tests](notes/2026-12-12-clock-injection-deterministic-tests.md) | Testing & Quality |
