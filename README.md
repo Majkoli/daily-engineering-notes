@@ -8,6 +8,7 @@ A curated daily log of backend engineering deep-dives, **Java 21**, **Spring Boo
 
 | Date | Topic | Category |
 | :--- | :--- | :--- |
+| **2026-12-17** | [Zero-Downtime PostgreSQL Schema Migrations with Flyway](notes/2026-12-17-flyway-zero-downtime-migrations.md) | Database Engineering |
 | **2026-12-16** | [Constant-Time HMAC-SHA256 Signature Verification for Webhooks](notes/2026-12-16-hmac-sha256-constant-time-verification.md) | Security & APIs |
 | **2026-12-15** | [Exponential Backoff with Full Jitter for Upstream API Resilience](notes/2026-12-15-exponential-backoff-full-jitter.md) | Resilience & Fault Tolerance |
 | **2026-12-14** | [The Transactional Outbox Pattern for Reliable Event Publishing](notes/2026-12-14-transactional-outbox-pattern.md) | Distributed Systems |
