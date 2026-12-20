@@ -8,6 +8,7 @@ A curated daily log of backend engineering deep-dives, **Java 21**, **Spring Boo
 
 | Date | Topic | Category |
 | :--- | :--- | :--- |
+| **2026-12-20** | [High-Throughput Job Queues in PostgreSQL Using FOR UPDATE SKIP LOCKED](notes/2026-12-20-postgresql-skip-locked-work-queues.md) | Database & Concurrency |
 | **2026-12-19** | [SHA-256 Request Fingerprinting for Strict Idempotency Guarantees](notes/2026-12-19-idempotency-key-fingerprinting.md) | API Design |
 | **2026-12-18** | [Spring @Transactional Self-Invocation and Propagation Pitfalls](notes/2026-12-18-spring-transaction-propagation-pitfalls.md) | Spring Boot Internals |
 | **2026-12-17** | [Zero-Downtime PostgreSQL Schema Migrations with Flyway](notes/2026-12-17-flyway-zero-downtime-migrations.md) | Database Engineering |
