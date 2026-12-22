@@ -8,6 +8,7 @@ A curated daily log of backend engineering deep-dives, **Java 21**, **Spring Boo
 
 | Date | Topic | Category |
 | :--- | :--- | :--- |
+| **2026-12-22** | [Circuit Breaker State Machine: Closed, Open, and Half-Open Tuning](notes/2026-12-22-circuit-breaker-state-transitions.md) | Resilience & Fault Tolerance |
 | **2026-12-21** | [Immutable DTOs with Java Records and Jakarta Bean Validation](notes/2026-12-21-java-records-and-bean-validation.md) | Java 21 & API Design |
 | **2026-12-20** | [High-Throughput Job Queues in PostgreSQL Using FOR UPDATE SKIP LOCKED](notes/2026-12-20-postgresql-skip-locked-work-queues.md) | Database & Concurrency |
 | **2026-12-19** | [SHA-256 Request Fingerprinting for Strict Idempotency Guarantees](notes/2026-12-19-idempotency-key-fingerprinting.md) | API Design |
